@@ -1,12 +1,14 @@
 {
-  "name": "my-v0-project",
+"name": "my-v0-project",
+  "homepage": "http://fariszain.github.io/cv",
   "version": "0.1.0",
-  "private": true,
   "scripts": {
-    "build": "next build",
     "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "lint": "eslint .",
-    "start": "next start"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d out"
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",
